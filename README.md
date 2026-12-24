@@ -16,7 +16,7 @@ This is a web application built using Flask and TensorFlow for predicting crop d
 ## Features
 
 - **Disease Prediction**: Upload images of crop leaves, and the app will predict the disease based on the uploaded image.
-- **Model**: Uses a MobileNetV2-based Convolutional Neural Network (CNN) for disease classification.
+- **Model**: Uses a custom Convolutional Neural Network (CNN) with three convolution layers, trained on the PlantVillage dataset, for disease classification.
 - **Frontend**: Clean and responsive frontend built with HTML and Bootstrap.
 - **Backend**: Flask-based backend for handling image upload, model prediction, and result display.
 

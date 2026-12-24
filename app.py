@@ -24,8 +24,8 @@ class_names = [
     'Tomato__Bacterial_spot', 'Tomato__Early_blight', 'Tomato__Late_blight',
     'Tomato__Leaf_Mold', 'Tomato__Septoria_leaf_spot',
     'Tomato__Spider_mites_Two_spotted_spider_mite',
-    'Tomato__Target_Spot', 'Tomato__Tomato_mosaic_virus',
-    'Tomato__Tomato_Yellow_Leaf_Curl_Virus', 'Tomato__healthy'
+    'Tomato__Target_Spot', 'Tomato__Tomato_Yellow_Leaf_Curl_Virus',
+    'Tomato__Tomato_mosaic_virus', 'Tomato__healthy'
 ]
 
 
